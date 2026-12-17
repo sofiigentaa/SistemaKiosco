@@ -4,20 +4,11 @@ import { formatMinutes, useCalandria } from './CalandriaContext';
 import { CalandriaKind } from './chain';
 
 // Logo de Golondrina: la G de circuito dentro del escudo (misma familia que TERO).
-export const CalandriaMark: React.FC<{ className?: string; light?: boolean }> = ({ className, light }) => (
-  <svg viewBox="0 0 100 115" fill="none" className={className} role="img" aria-label="Golondrina">
-    <path
-      d="M 50 6 L 89 19 C 89 62 80 92 50 110 C 20 92 11 62 11 19 Z"
-      fill={light ? '#FFFFFF' : '#0B1220'}
-      stroke={light ? '#0E7490' : '#22D3EE'}
-      strokeWidth="6"
-      strokeLinejoin="round"
-    />
-    <path d="M66 40 H42 L32 50 V70 L42 80 H58 L66 72 V62 H52" stroke={light ? '#0B1220' : '#F1F5F9'} strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
-    <circle cx="66" cy="40" r="6" fill="#22D3EE" />
-    <circle cx="52" cy="62" r="6" fill="#22D3EE" />
-  </svg>
-);
+export const CalandriaMark: React.FC<{ className?: string; light?: boolean }> = ({ className }) => (
+  <span className={`inline-flex items-center justify-center ${className || ''}`}>
+    <img src="/msg-logo.png" alt="MSG Soluciones Digitales" draggable={false} className="w-full aspect-square rounded-[22%] object-cover" />
+  </span>
+)
 
 export const KIND_LABEL: Record<CalandriaKind, string> = {
   reposicion: 'Pedido a proveedores',

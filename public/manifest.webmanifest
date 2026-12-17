@@ -1,7 +1,7 @@
 {
   "name": "Golondrina",
   "short_name": "Golondrina",
-  "description": "Golondrina para tu kiosco: tareas de siempre con un botón. Una solución de tecnoros.ar.",
+  "description": "Golondrina para tu kiosco: tareas de siempre con un botón. Hecho por MSG soluciones digitales.",
   "lang": "es-AR",
   "start_url": "/",
   "scope": "/",
@@ -10,21 +10,16 @@
   "theme_color": "#0B1220",
   "icons": [
     {
-      "src": "/calandria-192.png",
+      "src": "/msg-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "/calandria-512.png",
+      "src": "/msg-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
-    },
-    {
-      "src": "/calandria.svg",
-      "sizes": "any",
-      "type": "image/svg+xml"
     }
   ]
 }

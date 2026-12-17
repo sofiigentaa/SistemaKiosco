@@ -5,7 +5,7 @@ import { formatCurrency, getDaysUntil } from '../utils/formatters';
 import { AsistenteChat, normalizar, Tema } from './AsistenteChat';
 import { BRAND } from '../config/brand';
 
-// Soporte de tecnoros.ar (se puede cambiar con VITE_SOPORTE_WHATSAPP).
+// Soporte de MSG soluciones digitales (se puede cambiar con VITE_SOPORTE_WHATSAPP).
 const SOPORTE = (import.meta.env.VITE_SOPORTE_WHATSAPP || '5493413130336').replace(/\D/g, '');
 const DAY = 86400000;
 const hora = (iso: string) => new Date(iso).toLocaleTimeString('es-AR', { hour: '2-digit', minute: '2-digit', hour12: false });
@@ -246,11 +246,11 @@ export const AsistenteKiosco: React.FC<{ onOpenCash: () => void; antesDeAccion?:
       chip: 'Hablar con una persona',
       palabras: ['soporte', 'persona', 'humano', 'ayuda', 'problema', 'error', 'no anda', 'no funciona', 'falla'],
       responder: () => ({
-        texto: 'Te atiende el equipo de tecnoros.ar por WhatsApp. Contanos qué pasó y en qué pantalla.',
+        texto: 'Te atiende el equipo de MSG soluciones digitales por WhatsApp. Contanos qué pasó y en qué pantalla.',
         accion: {
           enLugar: true,
           etiqueta: 'Escribir a soporte',
-          hacer: () => window.open(`https://wa.me/${SOPORTE}?text=${encodeURIComponent(`Hola tecnoros.ar, necesito ayuda con el sistema de ${BRAND.first} ${BRAND.second}.`)}`, '_blank', 'noopener'),
+          hacer: () => window.open(`https://wa.me/${SOPORTE}?text=${encodeURIComponent(`Hola MSG soluciones digitales, necesito ayuda con el sistema de ${BRAND.first} ${BRAND.second}.`)}`, '_blank', 'noopener'),
         },
       }),
     },
@@ -259,9 +259,9 @@ export const AsistenteKiosco: React.FC<{ onOpenCash: () => void; antesDeAccion?:
   return (
     <AsistenteChat
       temas={temas}
-      saludo="¡Hola! Soy el asistente de Golondrina. Preguntame cómo vas hoy o cómo se hace algo en el sistema."
+      saludo="¡Hola! Soy Golondrina, el asistente. Preguntame cómo vas hoy o cómo se hace algo en el sistema."
       soporteWhatsapp={SOPORTE}
-      soporteMensaje={`Hola tecnoros.ar, necesito ayuda con el sistema de ${BRAND.first} ${BRAND.second}.`}
+      soporteMensaje={`Hola MSG soluciones digitales, necesito ayuda con el sistema de ${BRAND.first} ${BRAND.second}.`}
       colorBoton="bg-slate-900 hover:bg-slate-800 text-white ring-2 ring-cyan-400/60"
       posicion={posicion || "bottom-20 right-4 lg:bottom-14 lg:right-6"}
       antesDeAccion={antesDeAccion}
